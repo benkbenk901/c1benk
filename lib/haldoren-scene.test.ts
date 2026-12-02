@@ -15,7 +15,7 @@ test('assets and profile/case copy match c1benk', () => {
   assert.equal(PROFILE.fullName, 'C1BENK');
   assert.equal(PROFILE.nickname, 'C1BENK');
   assert.equal(PROFILE.cardRole, 'WEB DEVELOPER // SOFTWARE ENGINEER');
-  assert.equal(CASES.length, 5);
+  assert.equal(CASES.length, 4);
   assert.equal(CASES[0].title, 'EVERYTHING WILL BE OKAY');
   assert.deepEqual(CASES[0].rows, ['GODOT // GDSCRIPT', '3D NARRATIVE GAME', '2026']);
   assert.equal(CASES[0].image, '/assets/project-game-nisa.png');
@@ -23,10 +23,8 @@ test('assets and profile/case copy match c1benk', () => {
   assert.equal(CASES[1].image, '/assets/project-buih-biru.png');
   assert.equal(CASES[2].title, 'JELAJAH JATIM');
   assert.equal(CASES[2].image, '/assets/project-jelajah-jatim.png');
-  assert.equal(CASES[3].title, 'FINANKU UMKM');
-  assert.equal(CASES[3].image, '/assets/project-finanku-umkm.png');
-  assert.equal(CASES[4].title, 'COZYPAWS');
-  assert.equal(CASES[4].image, '/assets/project-cozypaws.png');
+  assert.equal(CASES[3].title, 'COZYPAWS');
+  assert.equal(CASES[3].image, '/assets/project-cozypaws.png');
   assert.equal(ASSETS.plate, '/assets/hero-bg.jpeg');
   assert.equal(ASSETS.cut, '/assets/hero-bg.jpeg');
   assert.ok(ASSETS.casePlate.startsWith('https://images.higgs.ai/'));
@@ -80,8 +78,8 @@ test('transition playback rate starts slow, peaks ~4.2x, and eases out >= 1.2x',
 });
 
 test('case counter and wrapping behave deterministically', () => {
-  assert.equal(formatCaseCounter(0), '01 / 05');
-  assert.equal(formatCaseCounter(4), '05 / 05');
-  assert.equal(wrapCaseIndex(5), 0);
-  assert.equal(wrapCaseIndex(-1), 4);
+  assert.equal(formatCaseCounter(0), '01 / 04');
+  assert.equal(formatCaseCounter(3), '04 / 04');
+  assert.equal(wrapCaseIndex(4), 0);
+  assert.equal(wrapCaseIndex(-1), 3);
 });

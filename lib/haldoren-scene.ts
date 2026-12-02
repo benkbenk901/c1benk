@@ -65,13 +65,6 @@ export const CASES: readonly CaseItem[] = [
     text: '— a curated East Java trip planner with multi-day Bromo–Ijen–Ketapang itineraries, transparent pricing, and instant tour booking.',
   },
   {
-    image: '/assets/project-finanku-umkm.png',
-    title: 'FINANKU UMKM',
-    rows: ['NEXT.JS // ANALYTICS', 'FINANCE DASHBOARD', '2026'],
-    key: '// finanku umkm',
-    text: '— a real-time UMKM financial management dashboard tracking cashflow charts, budget limits, expense breakdowns, and invoicing.',
-  },
-  {
     image: '/assets/project-cozypaws.png',
     title: 'COZYPAWS',
     rows: ['NEXT.JS // E-COMMERCE', 'PET SHOP STOREFRONT', '2026'],

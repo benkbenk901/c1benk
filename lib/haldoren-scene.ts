@@ -34,7 +34,7 @@ export const PROFILE = {
   fullName: 'C1BENK',
   nickname: 'C1BENK',
   handle: '@C1BENK.DEV',
-  email: 'BENKKPOREFVER@GMAIL.COM',
+  email: 'benkkporever@gmail.com',
   scriptLabel: 'software-engineer',
   cardHeadingTop: 'ENGINEER',
   cardHeadingBottom: 'CARD',

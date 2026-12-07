@@ -259,7 +259,7 @@ export default function HaldorenHero() {
           className="tag t4 pre"
           aria-expanded={drawer === 'discuss'}
           onClick={(e) => {
-            e.preventDefault();
+            e.preventEvent();
             setDrawer((cur) => (cur === 'discuss' ? null : 'discuss'));
           }}
         >
@@ -315,16 +315,16 @@ export default function HaldorenHero() {
             <div className="contact-actions">
               <button
                 type="button"
-                class="contact-copy"
+                className="contact-copy"
                 onClick={handleCopyEmail}
               >
                 {copied ? (
-                  <> 
+                  <>
                     <Check size={14} strokeWidth={2.4} aria-hidden="true" />
                     <span>copied benkkporever@gmail.com</span>
                   </>
                 ) : (
-                  <> 
+                  <>
                     <Copy size={14} strokeWidth={2.2} aria-hidden="true" />
                     <span>copy email</span>
                   </>

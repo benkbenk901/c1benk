@@ -35,11 +35,11 @@ export const PROFILE = {
   nickname: 'C1BENK',
   handle: '@C1BENK.DEV',
   email: 'benkkporever@gmail.com',
-  scriptLabel: 'software-engineer',
+  scriptLabel: 'ai-engineer',
   cardHeadingTop: 'ENGINEER',
   cardHeadingBottom: 'CARD',
-  cardRole: 'SOFTWARE ENGINEER',
-  focus: 'SOFTWARE ENG',
+  cardRole: 'AI ENGINEER // SOFTWARE ENGINEER',
+  focus: 'AI & SOFTWARE ENG',
 } as const;
 
 export const CASES: readonly CaseItem[] = [

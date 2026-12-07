@@ -35,10 +35,10 @@ export const PROFILE = {
   nickname: 'C1BENK',
   handle: '@C1BENK.DEV',
   email: 'HI@C1BENK.DEV',
-  scriptLabel: 'web-developer',
+  scriptLabel: 'software-engineer',
   cardHeadingTop: 'ENGINEER',
   cardHeadingBottom: 'CARD',
-  cardRole: 'WEB DEVELOPER // SOFTWARE ENGINEER',
+  cardRole: 'SOFTWARE ENGINEER',
   focus: 'WEB & SOFTWARE ENG',
 } as const;
 

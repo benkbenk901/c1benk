@@ -43,7 +43,6 @@ function BadgeCard({
           <br />
           {PROFILE.cardHeadingBottom}
         </h4>
-        <div className="yr">2026</div>
         <div className="role">{PROFILE.cardRole}</div>
         <div
           className="ph"

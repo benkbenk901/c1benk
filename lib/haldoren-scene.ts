@@ -25,7 +25,7 @@ export const R2 = 'https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/';
 export interface CaseItem {
   image: string;
   title: string;
-  rows: [string, string, string];
+  rows: [string, string];
   key: string;
   text: string;
 }
@@ -46,30 +46,51 @@ export const CASES: readonly CaseItem[] = [
   {
     image: '/assets/project-game-nisa.png',
     title: 'EVERYTHING WILL BE OKAY',
-    rows: ['GODOT // GDSCRIPT', '3D NARRATIVE GAME', '2026'],
+    rows: ['GODOT', 'GDSCRIPT'],
     key: '// everything will be okay',
     text: '— a 3D first-person narrative game built with Godot and GDScript, featuring interactive dialogue, phone HUD, and mouse-look controls.',
   },
   {
     image: '/assets/project-buih-biru.png',
     title: 'BUIH BIRU',
-    rows: ['NEXT.JS // TAILWIND', 'WEB LAUNDRY SERVICE', '2026'],
+    rows: ['NEXT.JS', 'TAILWIND'],
     key: '// web laundry',
     text: '— a clean service website for Buih Biru Laundry in Kediri, featuring shoe, bag, and helmet care with instant booking flow.',
   },
   {
     image: '/assets/project-jelajah-jatim.png',
     title: 'JELAJAH JATIM',
-    rows: ['NEXT.JS // TYPESCRIPT', 'TRAVEL CURATION WEB', '2026'],
+    rows: ['NEXT.JS', 'TYPESCRIPT'],
     key: '// jelajah jatim',
     text: '— a curated East Java trip planner with multi-day Bromo–Ijen–Ketapang itineraries, transparent pricing, and instant tour booking.',
   },
   {
     image: '/assets/project-cozypaws.png',
     title: 'COZYPAWS',
-    rows: ['NEXT.JS // E-COMMERCE', 'PET SHOP STOREFRONT', '2026'],
+    rows: ['NEXT.JS', 'REACT'],
     key: '// cozypaws shop',
     text: '— a playful pet supplies marketplace featuring category discovery, seller product listings, cart tracking, and customer ratings.',
+  },
+  {
+    image: '/assets/project-wenty-2d.png',
+    title: 'WENTY',
+    rows: ['GODOT', 'GDSCRIPT'],
+    key: '// wenty platformer',
+    text: '— a pixel-art 2D platformer with an adventure mode, 2–4 player co-op, character selection, and game settings.',
+  },
+  {
+    image: '/assets/project-kasir-umkm.png',
+    title: 'KASIR UMKM',
+    rows: ['KOTLIN', 'JETPACK COMPOSE'],
+    key: '// kasir umkm',
+    text: '— an Android point-of-sale app for small businesses with quick checkout, product and stock management, transaction history, and thermal receipt printing.',
+  },
+  {
+    image: '/assets/project-where-are-you.png',
+    title: 'WHERE ARE YOU',
+    rows: ['KOTLIN', 'JETPACK COMPOSE'],
+    key: '// where are you',
+    text: '— a realtime location-tracking app for couples and families, combining login and home in one flow with a live map, active circle members, battery and motion status, and an SOS trigger.',
   },
 ] as const;
 

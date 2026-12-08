@@ -15,9 +15,9 @@ test('assets and profile/case copy match c1benk', () => {
   assert.equal(PROFILE.fullName, 'C1BENK');
   assert.equal(PROFILE.nickname, 'C1BENK');
   assert.equal(PROFILE.cardRole, 'SOFTWARE ENGINEER');
-  assert.equal(CASES.length, 4);
+  assert.equal(CASES.length, 7);
   assert.equal(CASES[0].title, 'EVERYTHING WILL BE OKAY');
-  assert.deepEqual(CASES[0].rows, ['GODOT // GDSCRIPT', '3D NARRATIVE GAME', '2026']);
+  assert.deepEqual(CASES[0].rows, ['GODOT', 'GDSCRIPT']);
   assert.equal(CASES[0].image, '/assets/project-game-nisa.png');
   assert.equal(CASES[1].title, 'BUIH BIRU');
   assert.equal(CASES[1].image, '/assets/project-buih-biru.png');
@@ -25,6 +25,15 @@ test('assets and profile/case copy match c1benk', () => {
   assert.equal(CASES[2].image, '/assets/project-jelajah-jatim.png');
   assert.equal(CASES[3].title, 'COZYPAWS');
   assert.equal(CASES[3].image, '/assets/project-cozypaws.png');
+  assert.equal(CASES[4].title, 'WENTY');
+  assert.equal(CASES[4].image, '/assets/project-wenty-2d.png');
+  assert.equal(CASES[5].title, 'KASIR UMKM');
+  assert.equal(CASES[5].image, '/assets/project-kasir-umkm.png');
+  assert.equal(CASES[6].title, 'WHERE ARE YOU');
+  assert.equal(CASES[6].image, '/assets/project-where-are-you.png');
+  for (const item of CASES) {
+    assert.equal(item.rows.length, 2);
+  }
   assert.equal(ASSETS.plate, '/assets/hero-bg.jpeg');
   assert.equal(ASSETS.cut, '/assets/hero-bg.jpeg');
   assert.ok(ASSETS.casePlate.startsWith('https://images.higgs.ai/'));

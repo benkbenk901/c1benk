@@ -1204,7 +1204,7 @@ export default function HaldorenHero() {
             </h3>
             <p className="contact-sub">
               {drawer === 'contacts'
-                ? 'Software Development'
+                ? 'Software Engineer'
                 : 'Available for full-stack apps, frontend systems, and product engineering.'}
             </p>
             <div className="contact-rows">
@@ -1214,7 +1214,7 @@ export default function HaldorenHero() {
               </div>
               <div>
                 <span>ROLE</span>
-                <b>Software Development</b>
+                <b>Software Engineer</b>
               </div>
               <div>
                 <span>STACK</span>

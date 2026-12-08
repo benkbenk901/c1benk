@@ -24,20 +24,20 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: 'c1benk — Software Engineer',
+  title: 'c1benk — Software Development',
   description:
-    'Portfolio of c1benk, Software Engineer.',
+    'Portfolio of c1benk, Software Development.',
   openGraph: {
-    title: 'c1benk — Software Engineer',
+    title: 'c1benk — Software Development',
     description:
-      'Portfolio of c1benk, Software Engineer.',
+      'Portfolio of c1benk, Software Development.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'c1benk — Software Engineer',
+    title: 'c1benk — Software Development',
     description:
-      'Portfolio of c1benk, Software Engineer.',
+      'Portfolio of c1benk, Software Development.',
   },
 };
 

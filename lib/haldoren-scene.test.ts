@@ -14,7 +14,7 @@ import {
 test('assets and profile/case copy match c1benk', () => {
   assert.equal(PROFILE.fullName, 'C1BENK');
   assert.equal(PROFILE.nickname, 'C1BENK');
-  assert.equal(PROFILE.cardRole, 'SOFTWARE ENGINEER');
+  assert.equal(PROFILE.cardRole, 'SOFTWARE DEVELOPMENT');
   assert.equal(CASES.length, 7);
   assert.equal(CASES[0].title, 'EVERYTHING WILL BE OKAY');
   assert.deepEqual(CASES[0].rows, ['GODOT', 'GDSCRIPT']);
